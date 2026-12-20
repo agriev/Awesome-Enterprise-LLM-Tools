@@ -559,6 +559,12 @@ A curated list of open-source tools and frameworks for building enterprise-grade
   - Set up high availability
   - Regular security updates
 
+### ai-panel
+- **Description**: MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) with a React console
+- **Enterprise Features**: OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, prepaid usage billing
+- **GitHub**: https://github.com/ai-dashboad/ai-panel
+- **Use Cases**: Self-hosted AI API gateway, token relay, per-customer usage billing
+
 ## 📊 Observability & Monitoring
 
 ### OpenTelemetry
